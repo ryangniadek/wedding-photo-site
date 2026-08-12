@@ -1,0 +1,13 @@
+node_modules/
+.next/
+out/
+.env*
+!.env.example
+.DS_Store
+*.tsbuildinfo
+npm-debug.log*
+
+# Photographer originals stay private and are streamed through the download
+# route. In production this directory is replaced by private object storage.
+private/originals/*
+!private/originals/.gitkeep
